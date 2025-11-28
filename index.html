@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple PWA that measures the time a person is talking">
+    <meta name="theme-color" content="#000000">
+    <title>TimeTaker</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="app-title">TimeTaker</h1>
+        
+        <div class="timer-display" id="timer">00:00:00</div>
+        
+        <div class="status" id="status">Ready</div>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">Start</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+        
+        <div class="threshold-control">
+            <label for="threshold">Sensitivity Threshold</label>
+            <input type="range" id="threshold" min="0" max="100" value="30">
+            <div class="threshold-labels">
+                <span>Low</span>
+                <span id="thresholdValue">30</span>
+                <span>High</span>
+            </div>
+        </div>
+        
+        <div class="audio-meter">
+            <div class="meter-bar" id="meterBar"></div>
+            <div class="threshold-line" id="thresholdLine"></div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
